@@ -1,7 +1,7 @@
 /**
  * Flash On Electric LLC - Interactive UX Logic
  * Official Website: flashonelectric.com
- * Texas Master Electrician Licensed & Insured
+ * Texas Electrical Contractor Licensed & Insured
  * 250 Verified 5-Star Reviews • Hired 373+ Times
  */
 
